@@ -84,13 +84,13 @@
     "albumOrder": 4,
     "albumCover": "images/covers/cheap-silver-bad-luck-and-bright-lights-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/bad-luck-&-bright-lights-1.png",
     "audio": "https://www.dropbox.com/scl/fi/lo7u2sfp0hhc4basp07lr/cheap-silver-bad-luck-and-bright-lights-MP3-mastered.mp3?rlkey=bdydg6ahz508akcs11yxlzgk1&st=w74pqnfr&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/lo7u2sfp0hhc4basp07lr/cheap-silver-bad-luck-and-bright-lights-MP3-mastered.mp3?rlkey=bdydg6ahz508akcs11yxlzgk1&st=w74pqnfr&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -98,5 +98,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "cheap-silver-good-intentions",
+    "num": "04",
+    "title": "Good Intentions",
+    "artist": "Cheap Silver",
+    "album": "Bad Luck & Bright Lights",
+    "trackNumber": 4,
+    "albumOrder": 4,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/cheap-silver-good-intentions-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/jv1t9235di4jopmwhonpv/Cheap-Silver-Good-Intentions-V2-Master.mp3?rlkey=l10s4os0upp07q6ujjkue4g3l&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/jv1t9235di4jopmwhonpv/Cheap-Silver-Good-Intentions-V2-Master.mp3?rlkey=l10s4os0upp07q6ujjkue4g3l&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
